@@ -1,8 +1,8 @@
-# Viernes 03 de septiembre:
+## Viernes 03 de septiembre:
 1. Se crea la cuenta en github.
 2. Se prueban los comandos de git agregando un movimiento al duckiebot en la carpeta mov_duckiebot.py.
 
-# Sábado 04 de septiembre:
+## Sábado 04 de septiembre:
 1. Se agrega el resto de movimientos al duckiebot (giro izquierda y derecha) además de tecla boost ('e').
 2. Se prueba si las velocidades son correctas, y se corrigen.
 3. Se intenta agregar más movimientos (aceleración, desaceleración), no se logra (UnU).
